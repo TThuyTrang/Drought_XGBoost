@@ -1,0 +1,4 @@
+model,split,n_samples,rmse,mae,r2,bias
+XGBoost (Basin-Aware),Train,72372,0.086826,0.065442,0.992559,-3e-06
+XGBoost (Basin-Aware),Validation,11736,0.214999,0.172675,0.959838,0.026904
+XGBoost (Basin-Aware),Test,15648,0.223701,0.175234,0.939083,-0.023817
