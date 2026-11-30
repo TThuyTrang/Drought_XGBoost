@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.venv-2/
+venv/
+.env
+*.tmp
+*.bak
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data: ẩn toàn bộ dữ liệu thô/trung gian & DB cục bộ, chỉ giữ data/gold/ và ranh giới bản đồ
+data/*
+!data/gold/
+!data/gold/**
+!data/silver/
+data/silver/*
+!data/silver/boundaries/
+!data/silver/boundaries/**
+data/drought_app.db
+data/drought_app.db-*
+
+# Ẩn các notebook tiền xử lý dữ liệu thô/trung gian khỏi GitHub (vẫn giữ trên máy)
+notebooks/01_bronze_ingestion.ipynb
+notebooks/02_silver_transformation.ipynb
+notebooks/03_gold_feature_engineering.ipynb
+
+# Large raw/netcdf & model archives
+*.nc
+models/archive/
+
+# Chỉ đồng bộ bộ trọng số Champion models/basin_aware_v2/ trên Git
+models/*
+!models/basin_aware_v2/
+!models/basin_aware_v2/**
+
+# Temporary & OS files
+*.log
+.DS_Store
+.pytest_cache/
