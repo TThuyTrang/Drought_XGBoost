@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 44" width="210" height="44">
+  <defs>
+    <linearGradient id="dlLogoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#16A34A"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="3" width="38" height="38" rx="11" fill="url(#dlLogoGrad)"/>
+  <path d="M21 10 C21 10 13 20 13 25.5 C13 29.9 16.6 33.5 21 33.5 C25.4 33.5 29 29.9 29 25.5 C29 20 21 10 21 10 Z" fill="#FFFFFF" fill-opacity="0.92"/>
+  <path d="M21 16 C21 21 18.2 25.2 18.2 27.6 C18.2 29.2 19.4 30.4 21 30.4" fill="none" stroke="#16A34A" stroke-width="2" stroke-linecap="round"/>
+  <text x="50" y="24" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="19" font-weight="800" fill="url(#dlLogoGrad)" letter-spacing="-0.4">DroughtLens</text>
+  <text x="50" y="38" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="10.5" font-weight="600" fill="#64748B" letter-spacing="0.4">SPEI-3 · ĐBSCL</text>
+</svg>
